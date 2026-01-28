@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1a1a2e;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 400px;
+    width: 100%;
+}
+
+.calculator {
+    background: #16213e;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.display {
+    background: #0f3460;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.previous {
+    font-size: 1.2rem;
+    color: #a9a9a9;
+    min-height: 30px;
+    word-break: break-all;
+}
+
+.current {
+    font-size: 2.5rem;
+    font-weight: bold;
+    min-height: 50px;
+    word-break: break-all;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.btn {
+    height: 70px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.number {
+    background: #2c3e50;
+}
+
+.number:hover {
+    background: #34495e;
+}
+
+.operator {
+    background: #e74c3c;
+}
+
+.operator:hover {
+    background: #c0392b;
+}
+
+.clear {
+    background: #7f8c8d;
+}
+
+.clear:hover {
+    background: #95a5a6;
+}
+
+.equals {
+    background: #2ecc71;
+}
+
+.equals:hover {
+    background: #27ae60;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.instructions {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.instructions h5 {
+    color: #2ecc71;
+    margin-bottom: 10px;
+}
+
+.instructions ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.instructions li {
+    margin-bottom: 5px;
+    color: #bdc3c7;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .calculator {
+        padding: 15px;
+    }
+    
+    .btn {
+        height: 60px;
+        font-size: 1.3rem;
+    }
+    
+    .current {
+        font-size: 2rem;
+    }
+}
